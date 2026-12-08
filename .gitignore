@@ -1,0 +1,8 @@
+# Local Claude Code tooling (absolute paths, machine-specific)
+.claude/
+
+# macOS
+.DS_Store
+
+# Node (project has zero dependencies, but just in case)
+node_modules/
