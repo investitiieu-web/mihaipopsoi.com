@@ -233,7 +233,7 @@ export default {
 
   candidate: {
     eyebrow: 'The candidate',
-    title: 'Scholar, parliamentarian, foreign minister',
+    title: 'Ph.D., member of parliament, foreign minister',
     bio: [
       'Mihai Popșoi has been Deputy Prime Minister and Minister of Foreign Affairs of the Republic of Moldova since 2024. Born in 1987, he holds a Ph.D. in Political Studies from the University of Milan.',
       'He has spent most of his public life in the chair. For five years he was Deputy Speaker of Parliament. In 2022 he served as Vice-President of the Parliamentary Assembly of the Council of Europe, and from November 2025 to May 2026 he presided over the Committee of Ministers of the Council of Europe and its 46 member States.',

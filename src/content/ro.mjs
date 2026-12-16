@@ -236,7 +236,7 @@ export default {
 
   candidate: {
     eyebrow: 'Candidatul',
-    title: 'Cercetător, parlamentar, ministru de externe',
+    title: 'Doctor în studii politice, deputat, ministru de externe',
     bio: [
       'Mihai Popșoi este Viceprim-ministru și Ministru al Afacerilor Externe al Republicii Moldova din 2024. Născut în 1987, este doctor în studii politice al Universității din Milano.',
       'Cea mai mare parte a vieții sale publice a petrecut-o prezidând. Timp de cinci ani a fost Vicepreședinte al Parlamentului. În 2022 a fost Vicepreședinte al Adunării Parlamentare a Consiliului Europei, iar din noiembrie 2025 până în mai 2026 a prezidat Comitetul de Miniștri al Consiliului Europei, cu cele 46 de state membre ale sale.',

@@ -236,7 +236,7 @@ export default {
 
   candidate: {
     eyebrow: 'Le candidat',
-    title: 'Universitaire, parlementaire, ministre des affaires étrangères',
+    title: 'Docteur en études politiques, député, ministre des affaires étrangères',
     bio: [
       'Mihai Popșoi est Vice-Premier ministre et Ministre des affaires étrangères de la République de Moldova depuis 2024. Né en 1987, il est docteur en études politiques de l’Université de Milan.',
       'Il a passé l’essentiel de sa vie publique à présider. Pendant cinq ans, il a été Vice-Président du Parlement. En 2022, il a été Vice-Président de l’Assemblée parlementaire du Conseil de l’Europe et, de novembre 2025 à mai 2026, il a présidé le Comité des Ministres du Conseil de l’Europe et ses 46 États membres.',
