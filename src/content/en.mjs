@@ -357,6 +357,7 @@ export default {
         title: 'Follow the candidate',
         lines: ['Statements and updates from the campaign.'],
         links: [
+          { label: 'Facebook: Mihai Popșoi', href: 'https://www.facebook.com/PopsoiMihai' },
           { label: 'X: @MihaiPopsoi', href: 'https://x.com/MihaiPopsoi' },
           { label: 'Instagram: @mihaipopsoi', href: 'https://www.instagram.com/mihaipopsoi/' },
         ],
@@ -536,6 +537,7 @@ export default {
       { label: 'Contact', href: '#contact', anchor: true },
       { label: 'Permanent Mission in New York', href: 'https://rponuny.mfa.gov.md/en' },
       { label: 'Ministry of Foreign Affairs', href: 'https://mfa.gov.md/en' },
+      { label: 'Facebook', href: 'https://www.facebook.com/PopsoiMihai' },
       { label: 'X', href: 'https://x.com/MihaiPopsoi' },
       { label: 'Instagram', href: 'https://www.instagram.com/mihaipopsoi/' },
     ],

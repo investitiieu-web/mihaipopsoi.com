@@ -1,6 +1,7 @@
 // Contenu en français. Le HTML en ligne (<em>, <a>) est permis.
 // Après modification :  node src/build.mjs
 import en from './en.mjs';
+import stFr from './statement.fr.mjs';
 
 export default {
   meta: {
@@ -336,6 +337,7 @@ export default {
         title: 'Suivre le candidat',
         lines: ['Déclarations et actualités de la campagne.'],
         links: [
+          { label: 'Facebook : Mihai Popșoi', href: 'https://www.facebook.com/PopsoiMihai' },
           { label: 'X : @MihaiPopsoi', href: 'https://x.com/MihaiPopsoi' },
           { label: 'Instagram : @mihaipopsoi', href: 'https://www.instagram.com/mihaipopsoi/' },
         ],
@@ -350,10 +352,10 @@ export default {
     subtitle: 'Candidat de la République de Moldova à la présidence de l’Assemblée générale des Nations Unies pour sa quatre-vingt-deuxième session',
     motto: 'Unis par la Charte. Agir pour tous.',
     mottoSub: 'Des engagements à l’action — pour la paix, pour les peuples et pour les générations futures.',
-    note: 'Le texte intégral de la déclaration de vision est reproduit ci-dessous dans sa version anglaise originale, celle diffusée aux États Membres.',
+    note: 'Traduction de travail non officielle. La version officielle diffusée aux États Membres est en anglais.',
     tocTitle: 'Sommaire',
-    sections: en.statement.sections,
-    closing: en.statement.closing,
+    sections: stFr.sections,
+    closing: stFr.closing,
   },
 
   footer: {
@@ -363,6 +365,7 @@ export default {
       { label: 'Contact', href: '#contact', anchor: true },
       { label: 'Mission permanente à New York', href: 'https://rponuny.mfa.gov.md/en' },
       { label: 'Ministère des affaires étrangères', href: 'https://mfa.gov.md/en' },
+      { label: 'Facebook', href: 'https://www.facebook.com/PopsoiMihai' },
       { label: 'X', href: 'https://x.com/MihaiPopsoi' },
       { label: 'Instagram', href: 'https://www.instagram.com/mihaipopsoi/' },
     ],

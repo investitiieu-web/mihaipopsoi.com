@@ -4,7 +4,7 @@ Site de candidatură: Mihai Popșoi, candidat al Republicii Moldova la funcția 
 
 Site static, fără dependențe. Trei limbi: engleză (`/`), franceză (`/fr/`), română (`/ro/`). Fiecare limbă are pagina principală și pagina cu declarația de viziune integrală (`/vision-statement/`, `/ro/vision-statement/`, `/fr/vision-statement/`).
 
-Textele de program (viziune, priorități, leadership) provin din declarația oficială de viziune „Uniți prin Cartă. Rezultate pentru toți.”. Declarația integrală este în engleză pe toate cele trei versiuni; secțiunile de pe pagina principală sunt traduse în RO și FR.
+Textele de program (viziune, priorități, leadership) provin din declarația oficială de viziune „Uniți prin Cartă. Rezultate pentru toți.”. Versiunea oficială transmisă statelor membre este în engleză; declarația integrală este tradusă (traducere de lucru) și în română (`src/content/statement.ro.mjs`) și franceză (`src/content/statement.fr.mjs`), fiecare pagină purtând o notă care precizează acest lucru.
 
 ## Structura
 
@@ -52,7 +52,7 @@ Site-ul este acum în regim de lucru: afișează o bandă „Draft” și le cer
 - [x] Textele de program (viziune, priorități, leadership) preluate din declarația oficială de viziune.
 - [ ] Biografia, secțiunea „Moldova” și textele de contact — rămân propuneri de lucru, de verificat/aprobat.
 - [ ] Secțiunea „Susțineri” (endorsements) completată cu mesaje reale confirmate (acum este goală intenționat; nu se inventează susțineri).
-- [ ] Opțional: traducerea oficială RO și FR a declarației integrale (acum textul integral este în engleză pe toate versiunile, cu o notă explicativă).
+- [ ] Traducerile RO și FR ale declarației integrale sunt traduceri de lucru — de verificat/aprobat oficial (engleza rămâne versiunea transmisă statelor membre).
 - [ ] Citatul de la Summitul viitorului verificat cu procesul-verbal A/79/PV.4.
 - [ ] Cifrele din secțiunea „Moldova” reverificate la zi (refugiați UNHCR, mandatul în Consiliul pentru Drepturile Omului).
 - [ ] Datele de contact din `contact.blocks` confirmate. Cele ale Misiunii de la New York provin din listele Protocolului ONU (decembrie 2026); adresa, telefonul și e-mailul de presă ale MAE provin din copii arhivate ale mfa.gov.md (2025–2026), fiindcă site-ul nu răspundea la data verificării. Recomandat: o adresă de e-mail a campaniei pe domeniul propriu.

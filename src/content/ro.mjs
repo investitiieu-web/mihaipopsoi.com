@@ -1,6 +1,7 @@
 // Conținut în limba română. HTML-ul în linie (<em>, <a>) este permis.
 // După modificări:  node src/build.mjs
 import en from './en.mjs';
+import stRo from './statement.ro.mjs';
 
 export default {
   meta: {
@@ -336,6 +337,7 @@ export default {
         title: 'Urmăriți candidatul',
         lines: ['Declarații și noutăți din campanie.'],
         links: [
+          { label: 'Facebook: Mihai Popșoi', href: 'https://www.facebook.com/PopsoiMihai' },
           { label: 'X: @MihaiPopsoi', href: 'https://x.com/MihaiPopsoi' },
           { label: 'Instagram: @mihaipopsoi', href: 'https://www.instagram.com/mihaipopsoi/' },
         ],
@@ -350,10 +352,10 @@ export default {
     subtitle: 'Candidatul Republicii Moldova la Președinția Adunării Generale a Organizației Națiunilor Unite, sesiunea a optzeci și doua',
     motto: 'Uniți prin Cartă. Rezultate pentru toți.',
     mottoSub: 'De la angajamente la fapte — pentru pace, pentru oameni și pentru generațiile viitoare.',
-    note: 'Textul integral al declarației de viziune este redat mai jos în limba engleză, limba în care a fost transmis statelor membre.',
+    note: 'Traducere neoficială de lucru. Versiunea oficială transmisă statelor membre este în limba engleză.',
     tocTitle: 'Cuprins',
-    sections: en.statement.sections,
-    closing: en.statement.closing,
+    sections: stRo.sections,
+    closing: stRo.closing,
   },
 
   footer: {
@@ -363,6 +365,7 @@ export default {
       { label: 'Contact', href: '#contact', anchor: true },
       { label: 'Misiunea Permanentă la New York', href: 'https://rponuny.mfa.gov.md/ro' },
       { label: 'Ministerul Afacerilor Externe', href: 'https://mfa.gov.md/ro' },
+      { label: 'Facebook', href: 'https://www.facebook.com/PopsoiMihai' },
       { label: 'X', href: 'https://x.com/MihaiPopsoi' },
       { label: 'Instagram', href: 'https://www.instagram.com/mihaipopsoi/' },
     ],
