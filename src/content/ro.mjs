@@ -1,9 +1,11 @@
 // Conținut în limba română. HTML-ul în linie (<em>, <a>) este permis.
 // După modificări:  node src/build.mjs
+import en from './en.mjs';
+
 export default {
   meta: {
     title: 'Mihai Popșoi · Candidat la președinția Adunării Generale a ONU',
-    description: 'Mihai Popșoi, Viceprim-ministru și Ministru al Afacerilor Externe al Republicii Moldova, candidat la funcția de Președinte al Adunării Generale a Organizației Națiunilor Unite, sesiunea a 82-a, 2027–2028.',
+    description: 'Mihai Popșoi, Viceprim-ministru și Ministru al Afacerilor Externe al Republicii Moldova, candidat la funcția de Președinte al Adunării Generale a Organizației Națiunilor Unite, sesiunea a 82-a, 2027–2028. Declarație de viziune: „Uniți prin Cartă. Rezultate pentru toți.”',
     locale: 'ro_RO',
     jobTitle: 'Viceprim-ministru, Ministru al Afacerilor Externe al Republicii Moldova',
   },
@@ -17,20 +19,25 @@ export default {
     skip: 'Sari la conținut',
     vision: 'Viziune',
     priorities: 'Priorități',
+    leadership: 'Leadership',
     session: 'Sesiunea',
+    news: 'Noutăți',
+    endorsements: 'Susțineri',
     candidate: 'Candidatul',
     moldova: 'Moldova',
     documents: 'Documente',
     contact: 'Contact',
+    statement: 'Declarația de viziune',
   },
 
   hero: {
     eyebrow: 'Candidatul Republicii Moldova · Grupul statelor est-europene',
     meta: 'Alegerea de către Adunarea Generală: New York, iunie 2027.',
-    planksLabel: 'Cinci angajamente',
+    planksLabel: 'Cei trei piloni',
     role: 'La funcția de Președinte al Adunării Generale a Organizației Națiunilor Unite, sesiunea a 82-a, 2027–2028.',
-    theme: 'O Adunare a egalilor',
-    cta1: 'Citește viziunea',
+    theme: 'Uniți prin Cartă. Rezultate pentru toți.',
+    themeSub: 'De la angajamente la fapte — pentru pace, pentru oameni și pentru generațiile viitoare.',
+    cta1: 'Citește declarația de viziune',
     cta2: 'Curriculum vitae (PDF)',
     cvHref: 'assets/docs/Mihai-Popsoi-CV-RO.pdf',
     portraitAlt: 'Mihai Popșoi, portret oficial, cu drapelul Republicii Moldova și cel al Uniunii Europene în fundal',
@@ -38,12 +45,13 @@ export default {
 
   theme: {
     eyebrow: 'Viziune',
-    title: 'O Adunare a egalilor',
+    title: 'De ce Națiunile Unite',
     paras: [
-      'În sala Adunării Generale, fiecare stat membru are un loc, un vot și o voce. Carta numește acest lucru egalitate suverană. Pentru o țară mică, acesta este rostul Națiunilor Unite.',
-      'Republica Moldova este un stat mic, fără ieșire la mare și neutru prin Constituție. Am învățat să ascultăm înainte de a vorbi, să găsim înțelegere între vecini mai mari decât noi și să ne deschidem ușile atunci când alții au avut nevoie de adăpost. Acestea sunt deprinderile pe care le-aș aduce în fotoliul de Președinte.',
-      'Președintele Adunării Generale nu decide în locul statelor membre. El are grijă ca sala să rămână echitabilă, calendarul să poată fi ținut, iar promisiunile să fie consemnate. Vă cer încrederea de a face acest lucru pentru toate cele 193 de state membre, cu aceeași atenție pentru fiecare.',
+      'Accept cu profundă recunoștință și cu un adânc simț al responsabilității nominalizarea Republicii Moldova drept candidat la Președinția Adunării Generale a Organizației Națiunilor Unite, la sesiunea a optzeci și doua. Această nominalizare este mult mai mult decât o onoare personală. Este un angajament față de fiecare stat membru, față de principiile Cartei și față de convingerea că, în ciuda diferențelor dintre noi, națiunile se pot uni pentru a face față unor provocări pe care nicio țară nu le poate depăși singură.',
+      'Pentru o țară mică precum Republica Moldova, multilateralismul nu este un concept abstract. Este o necesitate practică și o expresie fundamentală a principiului că fiecare stat, indiferent de mărimea sau de resursele sale, are un loc egal și o voce egală în comunitatea internațională.',
+      'Națiunile Unite sunt locul în care învățăm că diplomația nu înseamnă absența dezacordului, ci hotărârea de a continua să vorbim în pofida lui. Președintele Adunării Generale nu poate rezolva fiecare criză. Dar Președintele poate ajuta la crearea spațiului în care dialogul ia locul tăcerii, compromisul devine posibil, iar multilateralismul își dovedește valoarea durabilă.',
     ],
+    more: 'Citește declarația de viziune integrală',
     signRole: 'Viceprim-ministru, Ministru al Afacerilor Externe al Republicii Moldova',
     motif: {
       alt: 'Sala Adunării Generale desenată din 193 de locuri identice pe opt rânduri, câte unul pentru fiecare stat membru al Organizației Națiunilor Unite',
@@ -58,90 +66,171 @@ export default {
 
   vision: {
     eyebrow: 'Priorități',
-    title: 'Cinci angajamente pentru sesiunea a 82-a',
-    lead: 'Fiecare ține de ceea ce un Președinte al Adunării Generale poate face cu atribuțiile funcției: să convoace, să faciliteze, să numească, să programeze și să raporteze.',
+    title: 'Ca multilateralismul să conteze',
+    lead: 'Cei trei piloni ai Organizației Națiunilor Unite — pacea și securitatea, dezvoltarea durabilă și drepturile omului — sunt inseparabili și trebuie tratați cu aceeași importanță. Scopul pentru sesiunea a optzeci și doua nu este de a redefini prioritățile Națiunilor Unite, ci de a întări legăturile dintre ele și de a asigura că Adunarea Generală continuă să producă rezultate pe toate cele trei planuri.',
     pillars: [
+      { title: 'Pace și securitate' },
+      { title: 'Dezvoltare durabilă' },
+      { title: 'Drepturile omului' },
+    ],
+    prioritiesTitle: 'Prioritățile sesiunii a optzeci și doua',
+    priorities: [
       {
-        title: 'Loc pentru fiecare delegație',
-        premise: 'Cele mai multe state membre au misiuni mici. O sesiune gândită pentru delegațiile mari le obligă pe celelalte să aleagă la ce reuniuni lipsesc.',
+        title: 'Respectarea Cartei ONU și promovarea păcii și securității internaționale',
+        premise: 'Carta nu este un instrument care să fie invocat selectiv. Principiile ei se aplică tuturor statelor, fără excepție.',
         items: [
-          'Niciun eveniment propriu al Președintelui adăugat în săptămâna la nivel înalt.',
-          'Calendarul sesiunii, stabilit împreună cu misiunile mici; deschiderea sesiunii următoare, convenită cu succesorul meu înainte de vară.',
-          'Informări periodice deschise tuturor statelor membre și întâlniri cu fiecare grup regional la începutul sesiunii.',
-          'Continuarea programului de burse al Președintelui pentru tineri diplomați din țările cel mai puțin dezvoltate, din țările în curs de dezvoltare fără ieșire la mare și din statele insulare mici în curs de dezvoltare.',
+          'Susținerea egalității suverane, a integrității teritoriale, a independenței politice, a soluționării pașnice a diferendelor și a interzicerii amenințării cu forța sau a folosirii ei.',
+          'Atenție reînnoită pentru prevenirea conflictelor, diplomația preventivă, medierea și consolidarea păcii.',
+          'Sprijin pentru protecția civililor și pentru agendele „Femeile, pacea și securitatea” și „Tineretul, pacea și securitatea”.',
         ],
       },
       {
-        title: 'Promisiunea pentru 2030, ținută',
-        premise: 'Sesiunea se deschide cu Summitul privind Obiectivele de dezvoltare durabilă, cu trei ani înainte de termen. Tot atunci statele membre încep să se gândească la ce urmează după Agenda 2030.',
+        title: 'Accelerarea dezvoltării durabile',
+        premise: 'Cu doar câțiva ani rămași până în 2030, sesiunea trebuie să dea un nou elan punerii în aplicare și să asigure mijloacele necesare.',
         items: [
-          'Prezidarea Summitului ODD, a Dialogului la nivel înalt privind finanțarea pentru dezvoltare și a reuniunii privind acoperirea universală cu servicii de sănătate, cu rezultate comunicate prompt.',
-          'Cofacilitatori numiți echilibrat, din Nord și din Sud, pentru fiecare proces lansat de Summit.',
-          'Programele de acțiune pentru țările cel mai puțin dezvoltate, pentru țările în curs de dezvoltare fără ieșire la mare și pentru statele insulare mici în curs de dezvoltare, discutate în plen.',
+          'Lucru cu statele membre, prin Summitul ODD din septembrie 2027, pentru susținerea voinței politice privind Agenda 2030.',
+          'Sprijin pentru Dialogul la nivel înalt privind finanțarea pentru dezvoltare și pentru Angajamentul de la Sevilla.',
+          'Încurajarea unei arhitecturi financiare internaționale mai receptive și a mobilizării de resurse publice și private.',
         ],
       },
       {
-        title: 'O Organizație care funcționează',
-        premise: 'Reforma o decid statele membre. Rolul Președintelui este să se asigure că fiecare dintre ele o poate urmări și își poate spune cuvântul: despre Inițiativa UN80, despre mandate și despre finanțele Organizației.',
+        title: 'Promovarea drepturilor omului, a egalității și a demnității umane',
+        premise: 'Drepturile omului nu sunt un pilon izolat. Sunt parte integrantă a păcii, a securității și a dezvoltării durabile.',
         items: [
-          'Informări periodice pentru toate statele membre despre Inițiativa UN80, revizuirea mandatelor și situația lichidităților.',
-          'Copreședinții pentru revitalizarea activității Adunării și pentru negocierile interguvernamentale privind reforma Consiliului de Securitate, numiți chiar la începutul sesiunii.',
-          'Pregătirea evaluării din 2028 a Pactului pentru viitor, astfel încât ea să măsoare ce s-a pus în aplicare.',
+          'Angajament reînnoit pentru protecția și promovarea drepturilor omului.',
+          'Promovarea egalității de gen și a participării depline, egale și semnificative a femeilor la luarea deciziilor.',
+          'Atenție deosebită pentru copii, tineri și persoanele afectate de conflicte și crize, inclusiv în mediul digital.',
         ],
       },
       {
-        title: 'Pace prin Cartă',
-        premise: 'Adunarea Generală este locul în care orice stat, mare sau mic, poate invoca Carta. Autoritatea ei crește atunci când folosește consecvent instrumentele pe care le are deja.',
+        title: 'Un răspuns al cooperării la vulnerabilitățile structurale',
+        premise: 'O instituție cu adevărat universală trebuie să audă țările a căror voce poate fi limitată de resurse reduse. Venind dintr-un stat mic, fără ieșire la mare, cunosc aceste constrângeri din proprie experiență.',
         items: [
-          'Convocarea promptă a Adunării de fiecare dată când în Consiliul de Securitate se folosește dreptul de veto, potrivit rezoluției 76/262, și difuzarea unui rezumat al dezbaterii.',
-          'Întâlniri periodice cu președinții Consiliului de Securitate și ai Consiliului Economic și Social, despre care statele membre sunt informate.',
-          'Marcarea, la 29 mai 2028, a optzeci de ani de operațiuni ONU de menținere a păcii, împreună cu țările care contribuie cu personal și cu cele care găzduiesc misiuni.',
+          'Atenție deosebită pentru statele mici, țările cel mai puțin dezvoltate, țările în curs de dezvoltare fără ieșire la mare, statele insulare mici în curs de dezvoltare și țările cu venituri medii vulnerabile.',
+          'Nicio țară să nu rămână fără o posibilitate reală de a participa la progresul global, de a beneficia de el și de a contribui la el.',
         ],
       },
       {
-        title: 'Uși deschise',
-        premise: 'Carta începe cu „Noi, popoarele”. Adunarea ar trebui să fie mai ușor de urmărit, în mai multe limbi, de mai mulți oameni, inclusiv de cei care vor trăi cel mai mult cu deciziile ei.',
+        title: 'La înălțimea angajamentelor de mediu',
+        premise: 'Schimbările climatice, stresul hidric, pierderea biodiversității și degradarea terenurilor amenință mijloacele de trai, sistemele alimentare și stabilitatea pe termen lung.',
         items: [
-          'Prezidarea evaluării la nivel înalt a Pactului digital global și invitarea panelului științific privind inteligența artificială să informeze toate statele membre.',
-          'Întâlniri periodice cu tinerii și cu societatea civilă, la New York și online.',
-          'Lucru în cele șase limbi oficiale, începând cu comunicările Biroului Președintelui.',
+          'Atenție la nivel înalt pentru acordurile existente, cu respectarea deplină a CCONUSC și a Acordului de la Paris, inclusiv continuarea COP32.',
+          'Sprijin pentru acțiunile din Conferința ONU privind apa (2026) și pentru pregătirea Conferinței ONU privind oceanul (2028).',
+        ],
+      },
+      {
+        title: 'Guvernanță responsabilă și incluzivă a tehnologiilor emergente',
+        premise: 'Pe măsură ce tehnologiile digitale și inteligența artificială ne modelează societățile, guvernanța digitală globală trebuie să țină pasul.',
+        items: [
+          'Sprijin pentru o primă evaluare la nivel înalt, substanțială, a Pactului digital global, cu drepturile omului în centru.',
+          'Dialog global incluziv privind guvernanța inteligenței artificiale, astfel încât fiecare stat membru să poată contribui la reguli și să beneficieze.',
+          'Reducerea decalajului digital și accesul echitabil la cunoaștere și inovare.',
+        ],
+      },
+      {
+        title: 'Ducerea mai departe a Pactului pentru viitor',
+        premise: 'Adoptate în 2024, Pactul pentru viitor și Declarația privind generațiile viitoare reînnoiesc cooperarea internațională. Sesiunea trebuie să valorifice acest elan.',
+        items: [
+          'Încurajarea punerii în aplicare a Pactului și a anexelor sale și a folosirii dovezilor științifice și a prospectivei strategice.',
+          'Sprijin pentru pregătirea evaluării Pactului și a Declarației privind generațiile viitoare în cadrul sesiunii a optzeci și treia.',
+          'Întărirea capacității noastre colective de a anticipa riscurile emergente și de a proteja generațiile viitoare.',
+        ],
+      },
+      {
+        title: 'O Adunare Generală revitalizată',
+        premise: 'Producem rezultate în timp ce reformăm. Revitalizarea Adunării Generale va fi o prioritate-cheie a Președinției.',
+        items: [
+          'Îmbunătățirea metodelor de lucru, reducerea proliferării rezoluțiilor și a decalajului dintre adoptare și aplicare.',
+          'Conectarea revitalizării cu Inițiativa UN80, cu evaluări transparente ale noilor mandate.',
+          'Întărirea dialogului cu președinții Consiliului de Securitate și ai ECOSOC și colaborarea strânsă cu viitorul Secretar General.',
         ],
       },
     ],
-    pledge: {
-      title: 'Cum ar fi condus Biroul Președintelui',
-      items: [
-        '<strong>Imparțial.</strong> Președintele servește 193 de state membre și nu primește instrucțiuni de la niciunul.',
-        '<strong>Echilibrat.</strong> Un cabinet cu membri din toate regiunile, cu paritate între femei și bărbați, și același echilibru între cofacilitatori.',
-        '<strong>Transparent.</strong> Contribuțiile, cheltuielile și personalul Biroului sunt publicate.',
-        '<strong>Continuu.</strong> Un raport scris de predare a mandatului către Președintele sesiunii a 83-a.',
-      ],
+  },
+
+  leadership: {
+    eyebrow: 'Leadership',
+    title: 'Felul meu de a conduce',
+    paras: [
+      'A conduce nu înseamnă a pretinde că ai toate răspunsurile. Înseamnă a aduce oamenii împreună pentru a le găsi.',
+      'Nu vin în fața statelor membre promițând soluții miraculoase. Nu există așa ceva. Ceea ce pot promite este să îmi dedic experiența, energia și angajamentul pentru ca Adunarea Generală să rămână un loc în care fiecare stat membru este ascultat, fiecare voce este respectată, iar dialogul continuă chiar și atunci când acordul pare greu de atins.',
+      'Pentru mine, a conduce are și o dimensiune profund umană. Voi pune un accent deosebit pe implicarea personală, ascultarea atentă și comunicarea directă, pentru că încrederea se construiește nu doar prin negocieri formale, ci și prin întâlniri personale și prin disponibilitatea de a înțelege perspective diferite de ale noastre.',
+    ],
+    quiet: {
+      label: 'O inițiativă',
+      title: 'The Quiet Conversation · La Sfat',
+      sub: 'Conversații pentru binele comun',
+      text: 'Un spațiu informal, incluziv și de încredere în care reprezentanții statelor membre, și alte voci relevante, pot face schimb de păreri în mod deschis, se pot asculta reciproc și pot căuta puncte comune dincolo de constrângerile negocierilor formale. Aceste conversații ar completa, niciodată nu ar înlocui, procesele interguvernamentale consacrate. Scopul lor ar fi simplu: să construiască înțelegere, să cultive încrederea și să ajute la crearea condițiilor pentru o implicare constructivă.',
     },
+    commitmentsTitle: 'Un set clar de angajamente',
+    commitments: [
+      '<strong>Imparțial.</strong> Să servesc fiecare stat membru cu imparțialitate, respect și dedicație și să nu primesc instrucțiuni de la niciunul.',
+      '<strong>Întemeiat pe Cartă.</strong> Călăuzit de Carta Organizației Națiunilor Unite și de Regulamentul de procedură al Adunării Generale.',
+      '<strong>De încredere.</strong> Să câștig încrederea statelor membre prin imparțialitate, integritate, transparență și consecvență în fiecare aspect al activității.',
+      '<strong>Prezent.</strong> Un Președinte accesibil și prezent, atent la preocupările tuturor delegațiilor, mari și mici.',
+    ],
   },
 
   session: {
     eyebrow: 'Sesiunea a 82-a',
-    title: 'Ce va avea de prezidat următorul Președinte',
-    lead: 'Statele membre au stabilit deja o mare parte din agendă. Acestea sunt momentele care vor defini sesiunea care se deschide în septembrie 2027.',
+    title: 'Reperele sesiunii',
+    lead: 'Sesiunea va coincide cu mai multe repere importante pentru Organizație. Acestea sunt momentele prin care multilateralismul poate arăta că dăinuie, se adaptează și produce rezultate.',
     items: [
       { when: 'Septembrie 2027', title: 'Deschiderea sesiunii', text: 'Președintele depune jurământul în sala Adunării Generale.' },
-      { when: 'Septembrie 2027', title: 'Summitul ODD', text: 'Șefii de stat și de guvern evaluează Agenda 2030 cu trei ani înainte de termen și încep să se gândească la ce urmează.' },
-      { when: 'Septembrie 2027', title: 'Săptămâna la nivel înalt', text: 'Dezbaterea generală, Dialogul la nivel înalt privind finanțarea pentru dezvoltare și reuniunea privind acoperirea universală cu servicii de sănătate.' },
-      { when: 'În timpul sesiunii', title: 'Pactul digital global', text: 'Evaluarea la nivel înalt pe care Pactul pentru viitor a stabilit-o pentru sesiunea a 82-a.' },
-      { when: 'În timpul sesiunii', title: 'UN80 și bugetul', text: 'Continuarea Inițiativei UN80, revizuirea mandatelor și un buget pentru 2028 adoptat sub presiune financiară.' },
-      { when: '4–6 mai 2028', title: 'Conferința ONU privind apa', text: 'Convocată la Dușanbe, Tadjikistan.' },
-      { when: '29 mai 2028', title: 'Optzeci de ani de menținere a păcii', text: 'Optzeci de ani de la înființarea primei misiuni ONU de menținere a păcii.' },
-      { when: 'Septembrie 2028', title: 'Evaluarea Pactului pentru viitor', text: 'Șefii de stat și de guvern se reunesc la deschiderea sesiunii a 83-a. Pregătirea îi revine sesiunii a 82-a.' },
+      { when: 'Septembrie 2027', title: 'Summitul ODD', text: 'Șefii de stat și de guvern reînnoiesc elanul Agendei 2030, cu doar câțiva ani rămași.' },
+      { when: 'Septembrie 2027', title: 'Finanțarea pentru dezvoltare', text: 'Dialogul la nivel înalt privind finanțarea pentru dezvoltare, pentru a avansa Angajamentul de la Sevilla și a asigura mijloacele de realizare a ODD.' },
+      { when: 'În timpul sesiunii', title: 'Pactul digital global', text: 'Prima evaluare la nivel înalt, cu drepturile omului și o abordare centrată pe oameni în centrul guvernanței digitale globale.' },
+      { when: 'În timpul sesiunii', title: 'UN80 și revitalizarea', text: 'Continuarea Inițiativei UN80 și revitalizarea Adunării Generale: producem rezultate în timp ce reformăm.' },
+      { when: 'În timpul sesiunii', title: 'Angajamentele de mediu', text: 'Continuarea COP32, acțiunile din Conferința ONU privind apa (2026) și pregătirea Conferinței ONU privind oceanul (2028).' },
+      { when: 'Sesiunea a 83-a', title: 'Evaluarea Pactului pentru viitor', text: 'Pregătirea evaluării Pactului și a Declarației privind generațiile viitoare îi revine sesiunii a optzeci și doua.' },
     ],
     road: {
       title: 'Drumul până la alegere',
       steps: [
         { when: '26 septembrie 2026', title: 'Anunțarea candidaturii', text: 'Prim-ministrul prezintă candidatura Republicii Moldova în cadrul dezbaterii generale.', done: true },
-        { when: 'Primăvara 2027, estimat', title: 'Declarația de viziune', text: 'Transmisă tuturor statelor membre, așa cum cere rezoluția 71/323 fiecărui candidat.' },
-        { when: 'Mai 2027, estimat', title: 'Dialogul informal', text: 'Un schimb deschis cu statele membre la New York, transmis de Națiunile Unite.' },
+        { when: 'Decembrie 2026', title: 'Declarația de viziune', text: 'Transmisă statelor membre, așa cum cere rezoluția 71/323 fiecărui candidat.', done: true },
+        { when: '2027, estimat', title: 'Dialogul informal', text: 'Un schimb deschis cu statele membre la New York, transmis de Națiunile Unite.' },
         { when: 'Iunie 2027', title: 'Alegerea', text: 'Adunarea Generală își alege Președintele cu cel puțin trei luni înainte de deschiderea sesiunii.' },
       ],
     },
+  },
+
+  news: {
+    eyebrow: 'Noutăți',
+    title: 'Noutăți și actualizări',
+    lead: 'Reperele candidaturii. Intrările noi se adaugă pe măsură ce campania avansează.',
+    items: [
+      {
+        date: 'Decembrie 2026',
+        tag: 'Declarația de viziune',
+        title: 'Declarația de viziune a fost publicată',
+        text: 'Declarația de viziune pentru sesiunea a optzeci și doua, „Uniți prin Cartă. Rezultate pentru toți.”, este transmisă statelor membre și publicată aici integral.',
+        href: 'vision-statement/',
+        cta: 'Citește declarația',
+      },
+      {
+        date: 'Octombrie 2026',
+        tag: 'Națiunile Unite',
+        title: 'Aleasă în Consiliul pentru Drepturile Omului',
+        text: 'Adunarea Generală a ales Republica Moldova în Consiliul pentru Drepturile Omului pentru mandatul 2027–2029.',
+      },
+      {
+        date: '26 septembrie 2026',
+        tag: 'Anunț',
+        title: 'Candidatura, anunțată la Adunarea Generală',
+        text: 'Prim-ministrul a prezentat candidatura Republicii Moldova la Președinția Adunării Generale în cadrul dezbaterii generale.',
+        href: 'https://gov.md/ro/comunicate-de-presa/prim-ministrul-vasile-tofan-la-onu-moldova-poate-ca-nu-va-deveni-o-mare-putere',
+        cta: 'Citește comunicatul',
+      },
+    ],
+  },
+
+  endorsements: {
+    eyebrow: 'Susțineri',
+    title: 'Sprijin pentru candidatură',
+    lead: 'Mesaje de susținere din partea statelor membre, a partenerilor și a personalităților publice vor apărea aici pe măsură ce campania avansează.',
+    empty: 'Susținerile vor fi publicate aici după confirmare.',
+    items: [],
   },
 
   candidate: {
@@ -209,10 +298,10 @@ export default {
   documents: {
     eyebrow: 'Documente',
     title: 'Pentru delegații și presă',
-    lead: 'Tot ce se află aici poate fi transmis în capitale. Declarația de viziune și înregistrarea dialogului informal vor fi adăugate pe măsură ce procesul avansează.',
+    lead: 'Tot ce se află aici poate fi transmis în capitale. Înregistrarea dialogului informal va fi adăugată pe măsură ce procesul avansează.',
     items: [
-      { kind: 'Viziune', title: 'Declarația de viziune', meta: 'Va fi transmisă statelor membre în 2027' },
-      { kind: 'Înregistrare', title: 'Dialogul informal cu statele membre', meta: 'Așteptat în mai 2027' },
+      { kind: 'Viziune', title: 'Declarația de viziune', meta: 'Text integral · pe acest site', href: 'vision-statement/', internal: true },
+      { kind: 'Înregistrare', title: 'Dialogul informal cu statele membre', meta: 'Așteptat în 2027' },
       { kind: 'PDF', title: 'Curriculum vitae', meta: 'Română, 4 pagini', href: 'assets/docs/Mihai-Popsoi-CV-RO.pdf' },
       { kind: 'PDF', title: 'Curriculum vitae în engleză', meta: 'Engleză, 4 pagini', href: 'assets/docs/Mihai-Popsoi-CV-EN.pdf' },
       { kind: 'PDF', title: 'Biografie', meta: 'Engleză, 1 pagină', href: 'assets/docs/Mihai-Popsoi-Biography-EN.pdf' },
@@ -254,9 +343,24 @@ export default {
     ],
   },
 
+  statement: {
+    eyebrow: 'Declarația de viziune',
+    backLabel: 'Înapoi la pagina principală',
+    title: 'Declarația de viziune',
+    subtitle: 'Candidatul Republicii Moldova la Președinția Adunării Generale a Organizației Națiunilor Unite, sesiunea a optzeci și doua',
+    motto: 'Uniți prin Cartă. Rezultate pentru toți.',
+    mottoSub: 'De la angajamente la fapte — pentru pace, pentru oameni și pentru generațiile viitoare.',
+    note: 'Textul integral al declarației de viziune este redat mai jos în limba engleză, limba în care a fost transmis statelor membre.',
+    tocTitle: 'Cuprins',
+    sections: en.statement.sections,
+    closing: en.statement.closing,
+  },
+
   footer: {
     line: 'Candidatul Republicii Moldova la funcția de Președinte al Adunării Generale a Organizației Națiunilor Unite, sesiunea a 82-a.',
     links: [
+      { label: 'Declarația de viziune', href: 'vision-statement/', internal: true },
+      { label: 'Contact', href: '#contact', anchor: true },
       { label: 'Misiunea Permanentă la New York', href: 'https://rponuny.mfa.gov.md/ro' },
       { label: 'Ministerul Afacerilor Externe', href: 'https://mfa.gov.md/ro' },
       { label: 'X', href: 'https://x.com/MihaiPopsoi' },

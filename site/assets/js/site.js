@@ -157,7 +157,7 @@
     // Blocks rise into place as they are reached. Only blocks still below the fold are held back.
     var fold = viewH() * 0.9;
     var blocks = [];
-    doc.querySelectorAll('.sec-head, .theme-head, .theme-copy, .hall, .pillar, .pledge, .calendar > li, .road, .cand-intro > *, .cand-cv, .pubs, .figures > li, .sources, .docs > li, .contact, .foot-grid').forEach(function (el) {
+    doc.querySelectorAll('.sec-head, .theme-head, .theme-copy, .hall, .pillars3, .pillar, .lead-copy, .quiet, .pledge, .calendar > li, .road, .news > li, .endorse > li, .endorse-empty, .cand-intro > *, .cand-cv, .pubs, .figures > li, .sources, .docs > li, .contact, .st-sec, .foot-grid').forEach(function (el) {
       if (el.getBoundingClientRect().top > fold) {
         el.classList.add('rv');
         blocks.push(el);

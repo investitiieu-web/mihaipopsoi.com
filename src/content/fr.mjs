@@ -1,9 +1,11 @@
 // Contenu en français. Le HTML en ligne (<em>, <a>) est permis.
 // Après modification :  node src/build.mjs
+import en from './en.mjs';
+
 export default {
   meta: {
     title: 'Mihai Popșoi · Candidat à la présidence de l’Assemblée générale des Nations Unies',
-    description: 'Mihai Popșoi, Vice-Premier ministre et Ministre des affaires étrangères de la République de Moldova, candidat à la présidence de l’Assemblée générale des Nations Unies pour la quatre-vingt-deuxième session, 2027–2028.',
+    description: 'Mihai Popșoi, Vice-Premier ministre et Ministre des affaires étrangères de la République de Moldova, candidat à la présidence de l’Assemblée générale des Nations Unies pour la quatre-vingt-deuxième session, 2027–2028. Déclaration de vision : « Unis par la Charte. Agir pour tous. »',
     locale: 'fr_FR',
     jobTitle: 'Vice-Premier ministre et Ministre des affaires étrangères de la République de Moldova',
   },
@@ -17,20 +19,25 @@ export default {
     skip: 'Aller au contenu',
     vision: 'Vision',
     priorities: 'Priorités',
+    leadership: 'Leadership',
     session: 'La session',
+    news: 'Actualités',
+    endorsements: 'Soutiens',
     candidate: 'Candidat',
     moldova: 'Moldova',
     documents: 'Documents',
     contact: 'Contact',
+    statement: 'Déclaration de vision',
   },
 
   hero: {
     eyebrow: 'Candidat de la République de Moldova · Groupe des États d’Europe orientale',
     meta: 'Élection par l’Assemblée générale : New York, juin 2027.',
-    planksLabel: 'Cinq engagements',
+    planksLabel: 'Les trois piliers',
     role: 'À la présidence de l’Assemblée générale des Nations Unies pour sa quatre-vingt-deuxième session, 2027–2028.',
-    theme: 'Une Assemblée d’égaux',
-    cta1: 'Lire la vision',
+    theme: 'Unis par la Charte. Agir pour tous.',
+    themeSub: 'Des engagements à l’action — pour la paix, pour les peuples et pour les générations futures.',
+    cta1: 'Lire la déclaration de vision',
     cta2: 'Curriculum vitæ (PDF, anglais)',
     cvHref: 'assets/docs/Mihai-Popsoi-CV-EN.pdf',
     portraitAlt: 'Mihai Popșoi, portrait officiel, devant les drapeaux de la République de Moldova et de l’Union européenne',
@@ -38,12 +45,13 @@ export default {
 
   theme: {
     eyebrow: 'Vision',
-    title: 'Une Assemblée d’égaux',
+    title: 'Pourquoi les Nations Unies',
     paras: [
-      'Dans la salle de l’Assemblée générale, chaque État Membre dispose d’un siège, d’une voix et d’une parole. La Charte appelle cela l’égalité souveraine. Pour un petit pays, c’est la raison d’être des Nations Unies.',
-      'La République de Moldova est un petit État, sans littoral, neutre en vertu de sa Constitution. Nous avons appris à écouter avant de parler, à trouver l’accord entre des voisins plus grands que nous, et à ouvrir nos portes quand d’autres cherchaient un refuge. Ce sont ces habitudes que j’apporterais au fauteuil du Président.',
-      'Le Président de l’Assemblée générale ne décide pas à la place des États Membres. Il veille à ce que la salle reste équitable, le calendrier tenable et les promesses consignées. Je sollicite votre confiance pour le faire au service des 193 États Membres, avec la même attention pour chacun.',
+      'C’est avec une profonde gratitude et un sens aigu de la responsabilité que j’accepte la désignation de la République de Moldova comme candidat à la présidence de l’Assemblée générale des Nations Unies pour sa quatre-vingt-deuxième session. Cette désignation est bien plus qu’un honneur personnel. C’est un engagement envers chaque État Membre, envers les principes de la Charte et envers la conviction que, malgré nos différences, les nations peuvent s’unir pour relever des défis qu’aucun pays ne peut surmonter seul.',
+      'Pour un petit pays comme la République de Moldova, le multilatéralisme n’est pas un concept abstrait. C’est une nécessité pratique et l’expression fondamentale du principe selon lequel chaque État, quelle que soit sa taille ou ses ressources, dispose d’une place égale et d’une voix égale au sein de la communauté internationale.',
+      'Les Nations Unies sont le lieu où l’on apprend que la diplomatie n’est pas l’absence de désaccord, mais la détermination à continuer de se parler malgré lui. Le Président de l’Assemblée générale ne peut résoudre toutes les crises. Mais il peut aider à créer l’espace où le dialogue remplace le silence, où le compromis devient possible et où le multilatéralisme démontre sa valeur durable.',
     ],
+    more: 'Lire la déclaration de vision intégrale',
     signRole: 'Vice-Premier ministre, Ministre des affaires étrangères de la République de Moldova',
     motif: {
       alt: 'La salle de l’Assemblée générale dessinée en 193 sièges identiques sur huit rangées, un pour chaque État Membre des Nations Unies',
@@ -58,90 +66,171 @@ export default {
 
   vision: {
     eyebrow: 'Priorités',
-    title: 'Cinq engagements pour la quatre-vingt-deuxième session',
-    lead: 'Chacun relève de ce qu’un Président de l’Assemblée générale peut faire avec les pouvoirs de sa charge : convoquer, faciliter, nommer, programmer et rendre compte.',
+    title: 'Donner corps au multilatéralisme',
+    lead: 'Les trois piliers des Nations Unies — la paix et la sécurité, le développement durable et les droits de l’homme — sont indissociables et doivent être traités avec la même importance. L’objectif pour la quatre-vingt-deuxième session n’est pas de redéfinir les priorités des Nations Unies, mais de renforcer les liens entre elles et de faire en sorte que l’Assemblée générale continue de produire des résultats sur les trois plans.',
     pillars: [
+      { title: 'Paix et sécurité' },
+      { title: 'Développement durable' },
+      { title: 'Droits de l’homme' },
+    ],
+    prioritiesTitle: 'Priorités de la quatre-vingt-deuxième session',
+    priorities: [
       {
-        title: 'De la place pour chaque délégation',
-        premise: 'La plupart des États Membres ont de petites missions. Une session pensée pour les plus grandes délégations oblige les autres à choisir les réunions qu’elles manqueront.',
+        title: 'Faire respecter la Charte des Nations Unies et promouvoir la paix et la sécurité internationales',
+        premise: 'La Charte n’est pas un instrument à invoquer de façon sélective. Ses principes s’appliquent à tous les États, sans exception.',
         items: [
-          'N’ajouter aucune manifestation du Président à la semaine de haut niveau.',
-          'Établir le calendrier de la session avec les petites missions, et convenir avant l’été de l’ouverture de la session suivante avec mon successeur.',
-          'Tenir des réunions d’information régulières ouvertes à tous les États Membres, et rencontrer chaque groupe régional en début de session.',
-          'Poursuivre le programme de bourses du Président pour les jeunes diplomates des pays les moins avancés, des pays en développement sans littoral et des petits États insulaires en développement.',
+          'Défendre l’égalité souveraine, l’intégrité territoriale, l’indépendance politique, le règlement pacifique des différends et l’interdiction de la menace ou de l’emploi de la force.',
+          'Encourager une attention renouvelée à la prévention des conflits, à la diplomatie préventive, à la médiation et à la consolidation de la paix.',
+          'Soutenir la protection des civils et les programmes « Femmes, paix et sécurité » et « Jeunesse, paix et sécurité ».',
         ],
       },
       {
-        title: 'Tenir la promesse de 2030',
-        premise: 'La session s’ouvre sur le Sommet sur les objectifs de développement durable, à trois ans de l’échéance. C’est aussi là que les États Membres commencent à réfléchir à la suite du Programme 2030.',
+        title: 'Accélérer le développement durable',
+        premise: 'À quelques années seulement de 2030, la session doit insuffler un nouvel élan à la mise en œuvre et assurer les moyens d’agir.',
         items: [
-          'Présider le Sommet sur les objectifs de développement durable, le Dialogue de haut niveau sur le financement du développement et la réunion sur la couverture sanitaire universelle, et en rendre compte sans délai.',
-          'Nommer des cofacilitateurs équilibrés entre le Nord et le Sud pour chaque processus lancé par le Sommet.',
-          'Faire entendre en séance plénière les programmes d’action en faveur des pays les moins avancés, des pays en développement sans littoral et des petits États insulaires en développement.',
+          'Travailler avec les États Membres, lors du Sommet sur les ODD de septembre 2027, pour soutenir la volonté politique autour du Programme 2030.',
+          'Soutenir le Dialogue de haut niveau sur le financement du développement et l’Engagement de Séville.',
+          'Encourager une architecture financière internationale plus réactive et la mobilisation de ressources publiques et privées.',
         ],
       },
       {
-        title: 'Une Organisation qui fonctionne',
-        premise: 'La réforme appartient aux États Membres. Le rôle du Président est de veiller à ce que chacun d’eux puisse la suivre et y peser, qu’il s’agisse de l’Initiative ONU80, des mandats ou des finances de l’Organisation.',
+        title: 'Faire progresser les droits de l’homme, l’égalité et la dignité humaine',
+        premise: 'Les droits de l’homme ne sont pas un pilier isolé. Ils font partie intégrante de la paix, de la sécurité et du développement durable.',
         items: [
-          'Maintenir des réunions d’information régulières pour tous les États Membres sur l’Initiative ONU80, l’examen des mandats et la situation de trésorerie.',
-          'Nommer dès l’ouverture de la session les coprésidents chargés de la revitalisation des travaux de l’Assemblée et des négociations intergouvernementales sur la réforme du Conseil de sécurité.',
-          'Préparer l’examen du Pacte pour l’avenir, en 2028, de sorte qu’il mesure ce qui a été mis en œuvre.',
+          'Encourager un engagement renouvelé en faveur de la protection et de la promotion des droits de l’homme.',
+          'Faire progresser l’égalité des genres et la participation pleine, égale et véritable des femmes à la prise de décisions.',
+          'Accorder une attention particulière aux enfants, aux jeunes et aux personnes touchées par les conflits et les crises, y compris dans l’environnement numérique.',
         ],
       },
       {
-        title: 'La paix par la Charte',
-        premise: 'L’Assemblée générale est le lieu où chaque État, grand ou petit, peut invoquer la Charte. Son autorité grandit lorsqu’elle utilise avec constance les outils dont elle dispose déjà.',
+        title: 'Rendre la coopération attentive aux vulnérabilités structurelles',
+        premise: 'Une institution véritablement universelle doit entendre les pays dont la voix peut être limitée par des ressources réduites. Venant d’un petit État sans littoral, je connais ces contraintes de première main.',
         items: [
-          'Convoquer l’Assemblée sans délai chaque fois qu’un veto est opposé au Conseil de sécurité, comme le prévoit la résolution 76/262, et diffuser un résumé du débat.',
-          'Rencontrer régulièrement les Présidents du Conseil de sécurité et du Conseil économique et social, et informer les États Membres de ces entretiens.',
-          'Marquer, le 29 mai 2028, les quatre-vingts ans du maintien de la paix des Nations Unies, avec les pays qui fournissent du personnel et ceux qui accueillent des missions.',
+          'Accorder une attention particulière aux petits États, aux pays les moins avancés, aux pays en développement sans littoral, aux petits États insulaires en développement et aux pays à revenu intermédiaire vulnérables.',
+          'Veiller à ce qu’aucun pays ne soit privé d’une véritable possibilité de participer au progrès mondial, d’en bénéficier et d’y contribuer.',
         ],
       },
       {
-        title: 'Des portes ouvertes',
-        premise: 'La Charte commence par « Nous, peuples ». L’Assemblée devrait être plus facile à suivre, dans davantage de langues, par davantage de personnes, y compris celles qui vivront le plus longtemps avec ses décisions.',
+        title: 'Être à la hauteur des engagements environnementaux',
+        premise: 'Les changements climatiques, le stress hydrique, la perte de biodiversité et la dégradation des terres menacent les moyens de subsistance, les systèmes alimentaires et la stabilité à long terme.',
         items: [
-          'Présider l’examen de haut niveau du Pacte numérique mondial, et inviter le groupe scientifique sur l’intelligence artificielle à informer tous les États Membres.',
-          'Tenir des rencontres régulières avec les jeunes et la société civile, à New York et en ligne.',
-          'Travailler dans les six langues officielles, à commencer par les communications du Bureau.',
+          'Maintenir une attention de haut niveau sur les accords existants, dans le plein respect de la CCNUCC et de l’Accord de Paris, y compris le suivi de la COP32.',
+          'Soutenir les suites de la Conférence des Nations Unies sur l’eau (2026) et la préparation de la Conférence des Nations Unies sur l’océan (2028).',
+        ],
+      },
+      {
+        title: 'Gouverner les technologies émergentes de manière responsable et inclusive',
+        premise: 'À mesure que les technologies numériques et l’intelligence artificielle façonnent nos sociétés, la gouvernance numérique mondiale doit suivre le rythme.',
+        items: [
+          'Soutenir un premier examen de haut niveau substantiel du Pacte numérique mondial, avec les droits de l’homme en son cœur.',
+          'Encourager un dialogue mondial inclusif sur la gouvernance de l’intelligence artificielle, afin que chaque État Membre puisse contribuer aux règles et en bénéficier.',
+          'Réduire la fracture numérique et garantir un accès équitable au savoir et à l’innovation.',
+        ],
+      },
+      {
+        title: 'Faire avancer le Pacte pour l’avenir',
+        premise: 'Adoptés en 2024, le Pacte pour l’avenir et la Déclaration sur les générations futures renouvellent la coopération internationale. La session doit saisir cet élan.',
+        items: [
+          'Encourager la mise en œuvre du Pacte et de ses annexes et le recours aux données scientifiques et à la prospective stratégique.',
+          'Soutenir la préparation de l’examen du Pacte et de la Déclaration sur les générations futures lors de la quatre-vingt-troisième session.',
+          'Renforcer notre capacité collective à anticiper les risques émergents et à protéger les générations futures.',
+        ],
+      },
+      {
+        title: 'Une Assemblée générale revitalisée',
+        premise: 'Nous agissons tout en réformant. La revitalisation de l’Assemblée générale sera une priorité majeure de la présidence.',
+        items: [
+          'Améliorer les méthodes de travail, réduire la prolifération des résolutions et l’écart entre adoption et mise en œuvre.',
+          'Relier la revitalisation à l’Initiative ONU80, avec des évaluations transparentes des nouveaux mandats.',
+          'Renforcer le dialogue avec les Présidents du Conseil de sécurité et de l’ECOSOC et travailler étroitement avec le futur Secrétaire général.',
         ],
       },
     ],
-    pledge: {
-      title: 'Comment le Bureau serait dirigé',
-      items: [
-        '<strong>Impartial.</strong> Le Président sert 193 États Membres et ne reçoit d’instructions d’aucun.',
-        '<strong>Équilibré.</strong> Un Cabinet issu de toutes les régions, à parité entre femmes et hommes, et le même équilibre parmi les cofacilitateurs.',
-        '<strong>Transparent.</strong> Les contributions, les dépenses et les effectifs du Bureau sont publiés.',
-        '<strong>Continu.</strong> Un rapport de passation écrit remis au Président de la quatre-vingt-troisième session.',
-      ],
+  },
+
+  leadership: {
+    eyebrow: 'Leadership',
+    title: 'Ma conception du leadership',
+    paras: [
+      'Diriger, ce n’est pas prétendre avoir toutes les réponses. C’est réunir les personnes pour les trouver ensemble.',
+      'Je ne me présente pas devant les États Membres en promettant des solutions miraculeuses. Il n’en existe pas. Ce que je peux promettre, c’est de consacrer mon expérience, mon énergie et mon engagement à faire en sorte que l’Assemblée générale demeure un lieu où chaque État Membre est entendu, où chaque voix est respectée et où le dialogue se poursuit même lorsque l’accord paraît difficile.',
+      'Pour moi, le leadership a aussi une dimension profondément humaine. J’accorderai une importance particulière à l’engagement personnel, à l’écoute attentive et à la communication directe, car la confiance se construit non seulement par des négociations formelles, mais aussi par des rencontres personnelles et par la volonté de comprendre des perspectives différentes des nôtres.',
+    ],
+    quiet: {
+      label: 'Une initiative',
+      title: 'The Quiet Conversation · La Sfat',
+      sub: 'Conversations pour le bien commun',
+      text: 'Un espace informel, inclusif et de confiance où les représentants des États Membres, et d’autres voix pertinentes, peuvent échanger franchement, s’écouter et rechercher un terrain d’entente au-delà des contraintes des négociations formelles. Ces conversations compléteraient, sans jamais les remplacer, les processus intergouvernementaux établis. Leur but serait simple : bâtir la compréhension, nourrir la confiance et aider à créer les conditions d’un engagement constructif.',
     },
+    commitmentsTitle: 'Un ensemble clair d’engagements',
+    commitments: [
+      '<strong>Impartial.</strong> Servir chaque État Membre avec impartialité, respect et dévouement, et ne recevoir d’instructions d’aucun.',
+      '<strong>Fondé sur la Charte.</strong> Guidé par la Charte des Nations Unies et le Règlement intérieur de l’Assemblée générale.',
+      '<strong>Digne de confiance.</strong> Gagner la confiance des États Membres par l’impartialité, l’intégrité, la transparence et la constance en toute chose.',
+      '<strong>Présent.</strong> Un Président accessible et présent, attentif aux préoccupations de toutes les délégations, grandes et petites.',
+    ],
   },
 
   session: {
     eyebrow: 'La quatre-vingt-deuxième session',
-    title: 'Ce que le prochain Président aura à présider',
-    lead: 'Les États Membres ont déjà fixé une grande partie de l’ordre du jour. Voici les moments qui marqueront la session qui s’ouvre en septembre 2027.',
+    title: 'Les grands rendez-vous de la session',
+    lead: 'La session coïncidera avec plusieurs rendez-vous importants pour l’Organisation. Ce sont les moments par lesquels le multilatéralisme peut montrer qu’il dure, s’adapte et produit des résultats.',
     items: [
       { when: 'Septembre 2027', title: 'Ouverture de la session', text: 'Le Président prête serment dans la salle de l’Assemblée générale.' },
-      { when: 'Septembre 2027', title: 'Sommet sur les ODD', text: 'Les chefs d’État et de gouvernement examinent le Programme 2030 à trois ans de l’échéance, et commencent à réfléchir à la suite.' },
-      { when: 'Septembre 2027', title: 'Semaine de haut niveau', text: 'Le débat général, le Dialogue de haut niveau sur le financement du développement et la réunion sur la couverture sanitaire universelle.' },
-      { when: 'Pendant la session', title: 'Pacte numérique mondial', text: 'L’examen de haut niveau que le Pacte pour l’avenir a fixé à la quatre-vingt-deuxième session.' },
-      { when: 'Pendant la session', title: 'ONU80 et le budget', text: 'Suite de l’Initiative ONU80, examen des mandats, et un budget pour 2028 adopté sous contrainte financière.' },
-      { when: '4–6 mai 2028', title: 'Conférence des Nations Unies sur l’eau', text: 'Convoquée à Douchanbé (Tadjikistan).' },
-      { when: '29 mai 2028', title: 'Quatre-vingts ans de maintien de la paix', text: 'Quatre-vingts ans depuis la création de la première mission de maintien de la paix des Nations Unies.' },
-      { when: 'Septembre 2028', title: 'Examen du Pacte pour l’avenir', text: 'Les chefs d’État et de gouvernement se réunissent à l’ouverture de la quatre-vingt-troisième session. La préparation revient à la quatre-vingt-deuxième.' },
+      { when: 'Septembre 2027', title: 'Sommet sur les ODD', text: 'Les chefs d’État et de gouvernement relancent la dynamique du Programme 2030, à quelques années de l’échéance.' },
+      { when: 'Septembre 2027', title: 'Financement du développement', text: 'Le Dialogue de haut niveau sur le financement du développement, pour faire avancer l’Engagement de Séville et assurer les moyens de réaliser les ODD.' },
+      { when: 'Pendant la session', title: 'Pacte numérique mondial', text: 'Le premier examen de haut niveau, plaçant les droits de l’homme et une approche centrée sur les personnes au cœur de la gouvernance numérique mondiale.' },
+      { when: 'Pendant la session', title: 'ONU80 et revitalisation', text: 'Suite de l’Initiative ONU80 et revitalisation de l’Assemblée générale : nous agissons tout en réformant.' },
+      { when: 'Pendant la session', title: 'Engagements environnementaux', text: 'Suivi de la COP32, suites de la Conférence des Nations Unies sur l’eau (2026) et préparation de la Conférence des Nations Unies sur l’océan (2028).' },
+      { when: 'Quatre-vingt-troisième session', title: 'Examen du Pacte pour l’avenir', text: 'La préparation de l’examen du Pacte et de la Déclaration sur les générations futures revient à la quatre-vingt-deuxième session.' },
     ],
     road: {
       title: 'Le chemin vers l’élection',
       steps: [
         { when: '26 septembre 2026', title: 'Annonce de la candidature', text: 'Le Premier ministre présente la candidature de la République de Moldova lors du débat général.', done: true },
-        { when: 'Printemps 2027, prévu', title: 'Déclaration de vision', text: 'Diffusée à tous les États Membres, comme la résolution 71/323 le demande à chaque candidat.' },
-        { when: 'Mai 2027, prévu', title: 'Dialogue informel', text: 'Un échange ouvert avec les États Membres à New York, retransmis par les Nations Unies.' },
+        { when: 'Décembre 2026', title: 'Déclaration de vision', text: 'Diffusée aux États Membres, comme la résolution 71/323 le demande à chaque candidat.', done: true },
+        { when: '2027, prévu', title: 'Dialogue informel', text: 'Un échange ouvert avec les États Membres à New York, retransmis par les Nations Unies.' },
         { when: 'Juin 2027', title: 'Élection', text: 'L’Assemblée générale élit son Président trois mois au moins avant l’ouverture de la session.' },
       ],
     },
+  },
+
+  news: {
+    eyebrow: 'Actualités',
+    title: 'Actualités et mises à jour',
+    lead: 'Les étapes de la candidature. De nouvelles entrées s’ajoutent au fil de la campagne.',
+    items: [
+      {
+        date: 'Décembre 2026',
+        tag: 'Déclaration de vision',
+        title: 'La déclaration de vision est publiée',
+        text: 'La déclaration de vision pour la quatre-vingt-deuxième session, « Unis par la Charte. Agir pour tous. », est diffusée aux États Membres et publiée ici intégralement.',
+        href: 'vision-statement/',
+        cta: 'Lire la déclaration',
+      },
+      {
+        date: 'Octobre 2026',
+        tag: 'Nations Unies',
+        title: 'Élue au Conseil des droits de l’homme',
+        text: 'L’Assemblée générale a élu la République de Moldova au Conseil des droits de l’homme pour le mandat 2027–2029.',
+      },
+      {
+        date: '26 septembre 2026',
+        tag: 'Annonce',
+        title: 'Candidature annoncée à l’Assemblée générale',
+        text: 'Le Premier ministre a présenté la candidature de la République de Moldova à la présidence de l’Assemblée générale lors du débat général.',
+        href: 'https://gov.md/en/comunicate-de-presa/prime-minister-un-moldova-may-never-become-great-power-it-can-certainly-become',
+        cta: 'Lire l’annonce',
+      },
+    ],
+  },
+
+  endorsements: {
+    eyebrow: 'Soutiens',
+    title: 'Soutiens à la candidature',
+    lead: 'Les messages de soutien des États Membres, des partenaires et de personnalités publiques figureront ici au fil de la campagne.',
+    empty: 'Les soutiens seront publiés ici une fois confirmés.',
+    items: [],
   },
 
   candidate: {
@@ -209,10 +298,10 @@ export default {
   documents: {
     eyebrow: 'Documents',
     title: 'Pour les délégations et la presse',
-    lead: 'Tout ce qui figure ici peut être transmis aux capitales. La déclaration de vision et la retransmission du dialogue informel seront ajoutées au fil du processus.',
+    lead: 'Tout ce qui figure ici peut être transmis aux capitales. La retransmission du dialogue informel sera ajoutée au fil du processus.',
     items: [
-      { kind: 'Vision', title: 'Déclaration de vision', meta: 'Sera diffusée aux États Membres en 2027' },
-      { kind: 'Retransmission', title: 'Dialogue informel avec les États Membres', meta: 'Attendu en mai 2027' },
+      { kind: 'Vision', title: 'Déclaration de vision', meta: 'Texte intégral · sur ce site', href: 'vision-statement/', internal: true },
+      { kind: 'Retransmission', title: 'Dialogue informel avec les États Membres', meta: 'Attendu en 2027' },
       { kind: 'PDF', title: 'Curriculum vitæ', meta: 'Anglais, 4 pages', href: 'assets/docs/Mihai-Popsoi-CV-EN.pdf' },
       { kind: 'PDF', title: 'Biographie', meta: 'Anglais, 1 page', href: 'assets/docs/Mihai-Popsoi-Biography-EN.pdf' },
       { kind: 'PDF', title: 'Curriculum vitæ en roumain', meta: 'Roumain, 4 pages', href: 'assets/docs/Mihai-Popsoi-CV-RO.pdf' },
@@ -254,9 +343,24 @@ export default {
     ],
   },
 
+  statement: {
+    eyebrow: 'Déclaration de vision',
+    backLabel: 'Retour à la page d’accueil',
+    title: 'Déclaration de vision',
+    subtitle: 'Candidat de la République de Moldova à la présidence de l’Assemblée générale des Nations Unies pour sa quatre-vingt-deuxième session',
+    motto: 'Unis par la Charte. Agir pour tous.',
+    mottoSub: 'Des engagements à l’action — pour la paix, pour les peuples et pour les générations futures.',
+    note: 'Le texte intégral de la déclaration de vision est reproduit ci-dessous dans sa version anglaise originale, celle diffusée aux États Membres.',
+    tocTitle: 'Sommaire',
+    sections: en.statement.sections,
+    closing: en.statement.closing,
+  },
+
   footer: {
     line: 'Candidat de la République de Moldova à la présidence de l’Assemblée générale des Nations Unies pour sa quatre-vingt-deuxième session.',
     links: [
+      { label: 'Déclaration de vision', href: 'vision-statement/', internal: true },
+      { label: 'Contact', href: '#contact', anchor: true },
       { label: 'Mission permanente à New York', href: 'https://rponuny.mfa.gov.md/en' },
       { label: 'Ministère des affaires étrangères', href: 'https://mfa.gov.md/en' },
       { label: 'X', href: 'https://x.com/MihaiPopsoi' },

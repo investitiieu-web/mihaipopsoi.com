@@ -2,7 +2,9 @@
 
 Site de candidatură: Mihai Popșoi, candidat al Republicii Moldova la funcția de Președinte al Adunării Generale a ONU, sesiunea a 82-a (2027–2028).
 
-Site static, fără dependențe. Trei limbi: engleză (`/`), franceză (`/fr/`), română (`/ro/`).
+Site static, fără dependențe. Trei limbi: engleză (`/`), franceză (`/fr/`), română (`/ro/`). Fiecare limbă are pagina principală și pagina cu declarația de viziune integrală (`/vision-statement/`, `/ro/vision-statement/`, `/fr/vision-statement/`).
+
+Textele de program (viziune, priorități, leadership) provin din declarația oficială de viziune „Uniți prin Cartă. Rezultate pentru toți.”. Declarația integrală este în engleză pe toate cele trei versiuni; secțiunile de pe pagina principală sunt traduse în RO și FR.
 
 ## Structura
 
@@ -47,12 +49,15 @@ node src/serve.mjs
 
 Site-ul este acum în regim de lucru: afișează o bandă „Draft” și le cere motoarelor de căutare să nu-l indexeze.
 
-- [ ] Textele (viziunea, cele cinci angajamente, biografia) aprobate de candidat. Sunt propuneri de lucru, nu texte oficiale.
+- [x] Textele de program (viziune, priorități, leadership) preluate din declarația oficială de viziune.
+- [ ] Biografia, secțiunea „Moldova” și textele de contact — rămân propuneri de lucru, de verificat/aprobat.
+- [ ] Secțiunea „Susțineri” (endorsements) completată cu mesaje reale confirmate (acum este goală intenționat; nu se inventează susțineri).
+- [ ] Opțional: traducerea oficială RO și FR a declarației integrale (acum textul integral este în engleză pe toate versiunile, cu o notă explicativă).
 - [ ] Citatul de la Summitul viitorului verificat cu procesul-verbal A/79/PV.4.
 - [ ] Cifrele din secțiunea „Moldova” reverificate la zi (refugiați UNHCR, mandatul în Consiliul pentru Drepturile Omului).
 - [ ] Datele de contact din `contact.blocks` confirmate. Cele ale Misiunii de la New York provin din listele Protocolului ONU (decembrie 2026); adresa, telefonul și e-mailul de presă ale MAE provin din copii arhivate ale mfa.gov.md (2025–2026), fiindcă site-ul nu răspundea la data verificării. Recomandat: o adresă de e-mail a campaniei pe domeniul propriu.
 - [ ] Fotografii suplimentare (de exemplu la tribuna Adunării Generale) cu drept de utilizare confirmat.
-- [ ] Declarația de viziune (PDF) adăugată în `site/assets/docs/` și legată în `documents.items`.
+- [x] Declarația de viziune integrală publicată pe site (`/vision-statement/`). Opțional: și un PDF descărcabil în `site/assets/docs/`.
 - [ ] Fonturile găzduite local în loc de Google Fonts, dacă se dorește evitarea apelurilor către terți (GDPR).
 - [ ] Domeniul `mihaipopsoi.com` înregistrat și legat de găzduire.
 - [ ] În `src/config.mjs`: `draft: false`, apoi `node src/build.mjs`.

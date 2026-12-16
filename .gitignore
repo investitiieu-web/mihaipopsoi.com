@@ -6,3 +6,5 @@
 
 # Node (project has zero dependencies, but just in case)
 node_modules/
+.vercel
+.env*
